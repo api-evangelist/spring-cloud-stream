@@ -72,21 +72,24 @@ Spring Cloud Stream is a framework for building event-driven microservices conne
 
 Everything profiled for Spring Cloud Stream is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/spring-cloud-stream/](https://apis.io/providers/spring-cloud-stream/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (4)
 
 - [Spring Cloud Stream Core API](https://apis.io/apis/spring-cloud-stream/spring-cloud-stream-core/) — Core programmatic API for building message-driven microservice applications. Provides functional programming model with java.util.function.Function,…
 - [Spring Cloud Stream Kafka Binder](https://apis.io/apis/spring-cloud-stream/spring-cloud-stream-kafka-binder/) — Apache Kafka binder for Spring Cloud Stream providing Kafka producer and consumer binding configuration, Kafka Streams support, partitioning, transaction…
 - [Spring Cloud Stream RabbitMQ Binder](https://apis.io/apis/spring-cloud-stream/spring-cloud-stream-rabbitmq-binder/) — RabbitMQ binder for Spring Cloud Stream providing AMQP-based messaging with support for exchanges, queues, routing keys, dead-letter exchanges, consumer…
+- [Spring Cloud Stream API](https://apis.io/apis/spring-cloud-stream/spring-cloud-stream-api/) — Spring Cloud Stream API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-23); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (1)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
 - [Spring Cloud Stream Binding Configuration](https://apis.io/schemas/spring-cloud-stream/spring-cloud-stream-binding/)
+- [GetApiRandomResponse](https://apis.io/schemas/spring-cloud-stream/spring-cloud-stream-get-api-random-response/)
+- [GetApiResponse](https://apis.io/schemas/spring-cloud-stream/spring-cloud-stream-get-api-response/)
 
 #### JSON Structure (1)
 
@@ -113,11 +116,12 @@ Example requests and responses.
 - [Spring Cloud Stream Kafka Binding Example](https://apis.io/examples/spring-cloud-stream/spring-cloud-stream-kafka-binding-example/)
 - [Spring Cloud Stream Rabbitmq Binding Example](https://apis.io/examples/spring-cloud-stream/spring-cloud-stream-rabbitmq-binding-example/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Spring Cloud Stream — jsonschema rules](https://apis.io/rules/spring-cloud-stream/spring-cloud-stream-jsonschema-spectral-rules/)
+- [Spring Cloud Stream API Rules](https://apis.io/rules/spring-cloud-stream/spring-cloud-stream-rules/)
 
 #### Security (2)
 
@@ -150,24 +154,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://spring.io/projects/spring-cloud-stream)
 - [Documentation](https://docs.spring.io/spring-cloud-stream/docs/current/reference/html/)
+- [Getting started](https://spring.io/quickstart)
 - [Support](https://spring.io/support)
-- [Blog](https://spring.io/blog/category/cloud)
+- [Blog](https://spring.io/blog)
+- [Security](https://spring.io/security)
 - [GitHub](https://github.com/spring-cloud)
+- [Status](https://status.spring.io/)
 
 ## API Evangelist rating
 
-**Kin Score 28.7** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 24.4 |
+| Discoverability | 71.4 |
+| Contract quality | 29.0 |
 | Contract governance | 23.5 |
-| Operational transparency | 26.3 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 1.9** — human-only
+**Agent readiness 1.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -190,6 +197,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
 
